@@ -5,6 +5,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Barlow+Condensed&weight=700&size=46&pause=700&color=C8AA70&center=true&vCenter=true&width=1100&height=120&lines=HUMANITZ+HACK+2026;PLAYER+ESP+%7C+ZOMBIE+ESP+%7C+LOOT+ESP;FULLBRIGHT+%7C+MOVEMENT+CONTROLS" alt="HumanitZ Hack 2026 with Player ESP, Zombie ESP, Loot ESP, and Fullbright" />
 
 <br/>
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/762a3b9d-58f3-4c36-8182-564119977650" />
+<img width="960" height="418" alt="image" src="https://github.com/user-attachments/assets/25b1f825-2f1b-40b4-b524-3a846cb4cbab" />
 
 <img src="https://img.shields.io/badge/Updates-Release_Info-C8AA70?style=for-the-badge&labelColor=21261D" alt="Updates: Release information" />
 <img src="https://img.shields.io/badge/Status-Working-82965E?style=for-the-badge&labelColor=21261D" alt="Status: Working" />
